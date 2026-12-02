@@ -1,0 +1,16 @@
+{
+  "name": "pep-primary-math-video-index",
+  "version": "1.0.0",
+  "private": true,
+  "description": "人教版小学数学 1-6 年级视频课程索引与 GitHub Pages 静态站点",
+  "scripts": {
+    "dev": "node scripts/serve.mjs 4174",
+    "check": "node --check app.js && node --check scripts/build.mjs && node --check scripts/serve.mjs && node --check scripts/test.mjs && node --check scripts/add_official_legacy_books.mjs",
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+

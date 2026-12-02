@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="人教版小学数学一至六年级新版课程视频索引，按教材册次、单元和课时浏览。"
+    />
+    <title>小学数学视频课索引</title>
+    <link
+      rel="icon"
+      href="./assets/favicon.ico?v=20261127-2"
+      sizes="any"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32.png?v=20261127-2"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="./assets/favicon-192.png?v=20261127-2"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./assets/apple-touch-icon.png?v=20261127-2"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
+      defer
+    ></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="回到页面顶部">
+          <span class="brand-mark" aria-hidden="true">
+            <img
+              src="./assets/logo.png?v=20261127-2"
+              width="56"
+              height="46"
+              alt=""
+            />
+          </span>
+          <span class="brand-copy">
+            <strong>小学数学视频课</strong>
+            <small>国家中小学智慧教育平台索引</small>
+          </span>
+        </a>
+
+        <div class="topbar-actions">
+          <span class="verified">
+            <span class="verified-dot" aria-hidden="true"></span>
+            2026.11.27 核验
+          </span>
+          <a
+            class="platform-link"
+            href="https://basic.smartedu.cn/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            前往平台
+            <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="overview" aria-labelledby="page-title">
+          <div class="overview-copy">
+            <p class="eyebrow">PEOPLE'S EDUCATION PRESS · GRADES 1—6</p>
+            <h1 id="page-title">一至六年级<br />数学视频课索引</h1>
+            <p class="overview-description">
+              依据 2022 版课程标准目录整理，优先收录平台标记为“新教材”的课程。
+              每节课直达官方播放页，并保留课程类型、教师与时长信息。
+            </p>
+          </div>
+
+          <div class="overview-metrics" aria-label="资源统计">
+            <div class="metric">
+              <span class="metric-value" id="metricBooks">12</span>
+              <span class="metric-label">册教材</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value" id="metricLessons">312</span>
+              <span class="metric-label">节视频课</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value" id="metricComplete">6</span>
+              <span class="metric-label">册完整覆盖</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value" id="metricPending">3</span>
+              <span class="metric-label">册待新版上架</span>
+            </div>
+          </div>
+
+          <div class="overview-formula" aria-hidden="true">
+            <span>x² + y²</span>
+            <span>a ÷ b</span>
+            <span>πr²</span>
+          </div>
+        </section>
+
+        <section class="library" aria-label="视频课程库">
+          <aside class="book-rail">
+            <div class="rail-heading">
+              <div>
+                <p class="section-kicker">TEXTBOOKS</p>
+                <h2>教材册次</h2>
+              </div>
+              <span class="rail-count">12</span>
+            </div>
+            <nav class="book-navigation" id="bookNavigation" aria-label="选择教材"></nav>
+            <div class="rail-note">
+              <i data-lucide="info" aria-hidden="true"></i>
+              <p>
+                四、五、六年级上册正在分批更新；下册按目录说明于 2027
+                春季进入新版周期。
+              </p>
+            </div>
+          </aside>
+
+          <section class="course-workspace">
+            <div class="toolbar">
+              <label class="search-box" for="searchInput">
+                <i data-lucide="search" aria-hidden="true"></i>
+                <input
+                  id="searchInput"
+                  type="search"
+                  placeholder="搜索当前册的单元、课时或教师"
+                  autocomplete="off"
+                />
+                <kbd>/</kbd>
+              </label>
+
+              <div class="filter-group" id="typeFilters" aria-label="课程类型筛选">
+                <button class="filter-chip is-active" data-type="all" type="button">
+                  全部
+                </button>
+                <button class="filter-chip" data-type="国家课" type="button">
+                  国家课
+                </button>
+                <button class="filter-chip" data-type="知识点微课包" type="button">
+                  知识点微课
+                </button>
+                <button class="filter-chip" data-type="精品课" type="button">
+                  精品课
+                </button>
+              </div>
+
+              <button class="icon-button" id="collapseButton" type="button" title="全部收起">
+                <i data-lucide="chevrons-up" aria-hidden="true"></i>
+                <span class="sr-only">全部收起</span>
+              </button>
+            </div>
+
+            <div class="book-header" id="bookHeader"></div>
+            <div class="result-summary" id="resultSummary" aria-live="polite"></div>
+            <div class="unit-list" id="unitList"></div>
+            <div class="empty-state" id="emptyState" hidden></div>
+            <section
+              class="bilibili-supplement"
+              id="bilibiliSupplement"
+              aria-label="B站补充课程"
+              hidden
+            ></section>
+          </section>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          资源来源：
+          <a href="https://basic.smartedu.cn/" target="_blank" rel="noreferrer">
+            国家中小学智慧教育平台
+          </a>
+        </p>
+        <p>课程版权归原作者及平台所有，本页仅作学习导航。</p>
+      </footer>
+    </div>
+  </body>
+</html>
